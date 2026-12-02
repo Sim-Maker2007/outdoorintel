@@ -6,7 +6,7 @@
   "source": {
     "fr": "https://peche.faune.gouv.qc.ca/regpec/fr/info/reglements?id_zone=16",
     "en": "https://peche.faune.gouv.qc.ca/regpec/en/info/reglements?id_zone=16",
-    "fetched_at": "2026-08-08",
+    "fetched_at": "2026-12-02",
     "note": "Rule text reproduced verbatim from the authority. Always verify against the source before fishing."
   },
   "coverage": {
@@ -21,78 +21,6 @@
   },
   "general": {
     "fr": [
-      {
-        "period": null,
-        "species": "Limite de prise",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Limite de longueur",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Engin de pêche",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Note",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Espèce:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Limite de prise:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Limite de longueur:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Note:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Engin de pêche:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
       {
         "period": "Du 1er avril 2026 au 22 avril 2026",
         "species": "Éperlan arc-en-ciel",
@@ -231,78 +159,6 @@
       }
     ],
     "en": [
-      {
-        "period": null,
-        "species": "Catch limit",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Length limit",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Fishing device",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Note",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Species:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Catch limit:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Length limit:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Note:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
-      {
-        "period": null,
-        "species": "Fishing device:",
-        "limit": null,
-        "length": null,
-        "gear": null,
-        "notes": null
-      },
       {
         "period": "From April 1st, 2026 to April 22nd, 2026",
         "species": "Rainbow smelt",
@@ -513,7 +369,7 @@
           {
             "period": "Mêmes que la zone",
             "species": "Touladi, moulac et lacmou",
-            "limit": "2 en tout",
+            "limit": "1 en tout",
             "length": "55 cm et plus",
             "gear": "Pêche à la ligne seulement",
             "notes": null
@@ -563,7 +419,7 @@
           {
             "period": "Same as the zone",
             "species": "Lake trout and splake trout",
-            "limit": "2 in all",
+            "limit": "1 in all",
             "length": "55 cm or more",
             "gear": "Angling only",
             "notes": null
@@ -951,7 +807,7 @@
           {
             "period": "Mêmes que la zone",
             "species": "Touladi, moulac et lacmou",
-            "limit": "2 en tout",
+            "limit": "1 en tout",
             "length": "55 cm et plus",
             "gear": "Pêche à la ligne seulement",
             "notes": null
@@ -1033,7 +889,7 @@
           {
             "period": "Same as the zone",
             "species": "Lake trout and splake trout",
-            "limit": "2 in all",
+            "limit": "1 in all",
             "length": "55 cm or more",
             "gear": "Angling only",
             "notes": null
@@ -1392,7 +1248,7 @@
           {
             "period": "Du 1er juillet 2026 au 15 septembre 2026",
             "species": "Touladi, moulac et lacmou",
-            "limit": "2 en tout",
+            "limit": "1 en tout",
             "length": "55 cm et plus",
             "gear": "Pêche à la ligne seulement",
             "notes": null
@@ -1482,7 +1338,7 @@
           {
             "period": "From July 1st, 2026 to September 15th, 2026",
             "species": "Lake trout and splake trout",
-            "limit": "2 in all",
+            "limit": "1 in all",
             "length": "55 cm or more",
             "gear": "Angling only",
             "notes": null
@@ -3333,7 +3189,7 @@
       "id_endro": 3287,
       "name": {
         "fr": "Lac Sainte-Rose",
-        "en": "Lake Sainte-Rose"
+        "en": "Lac Sainte-Rose"
       },
       "coordinates": {
         "lat": 46.45111,
@@ -3386,7 +3242,7 @@
       "id_endro": 12339,
       "name": {
         "fr": "Plan d’eau réglementé #12339 (voir la source)",
-        "en": "Regulated waterbody #12339 (see source)"
+        "en": "Plan d’eau réglementé #12339 (voir la source)"
       },
       "coordinates": null,
       "rules": {
@@ -3402,7 +3258,7 @@
       "id_endro": 2743,
       "name": {
         "fr": "Plan d’eau réglementé #2743 (voir la source)",
-        "en": "Regulated waterbody #2743 (see source)"
+        "en": "Plan d’eau réglementé #2743 (voir la source)"
       },
       "coordinates": null,
       "rules": {
@@ -3644,7 +3500,7 @@
       "id_endro": 860,
       "name": {
         "fr": "Plan d’eau réglementé #860 (voir la source)",
-        "en": "Regulated waterbody #860 (see source)"
+        "en": "Plan d’eau réglementé #860 (voir la source)"
       },
       "coordinates": null,
       "rules": {
@@ -3708,7 +3564,7 @@
           {
             "period": "Mêmes que la zone",
             "species": "Touladi, moulac et lacmou",
-            "limit": "2 en tout",
+            "limit": "1 en tout",
             "length": "55 cm et plus",
             "gear": "Pêche à la ligne seulement",
             "notes": null
@@ -3790,7 +3646,7 @@
           {
             "period": "Same as the zone",
             "species": "Lake trout and splake trout",
-            "limit": "2 in all",
+            "limit": "1 in all",
             "length": "55 cm or more",
             "gear": "Angling only",
             "notes": null
